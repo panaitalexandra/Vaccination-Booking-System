@@ -1,7 +1,7 @@
 import java.util.Random;
 /**
  *
- * @author Mihaila Alexia-Andreea
+ * @author Panait Claudia-Alexandra
  */
 public class Vaccin {
     private String nume;
@@ -36,4 +36,5 @@ public class Vaccin {
     public String toString() {
         return nume;
     }
+
 }
