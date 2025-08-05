@@ -6,7 +6,7 @@ import java.io.FileWriter;//scrie caractere in fisier
 import java.io.IOException;//tratarea erorilor de tip IO
 /**
  *
- * @author Mihaila Alexia-Andreea
+ * @author Panait Claudia-Alexandra
  */
 public class EmailService {
     private final String fisierNotificari = "notificari.txt";//o variabila privata si finala adica nu poate fi modificata dupa ce este initializata
@@ -42,4 +42,5 @@ public class EmailService {
             e.printStackTrace();//daca avem o eroare o detecteaza si o afiseaza
         }
     }
+
 }
