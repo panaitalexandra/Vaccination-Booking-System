@@ -1,6 +1,6 @@
 /**
  *
- * @author Mihaila ALexia-Andreea
+ * @author Panait Claudia-Alexandra
  */
 import java.io.*;
 import java.time.*;
@@ -89,4 +89,5 @@ public class ManagerProgramari {
             e.printStackTrace();
         }
     }
+
 }
