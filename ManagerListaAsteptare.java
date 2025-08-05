@@ -1,6 +1,6 @@
 /**
  *
- * @author Mihaila ALexia-Andreea
+ * @author Panait Claudia-Alexandra
  */
 import java.io.*;//pt lucru cu fisiere
 //pt colectii
@@ -78,4 +78,5 @@ public class ManagerListaAsteptare {
             e.printStackTrace();
         }
     }
+
 }
