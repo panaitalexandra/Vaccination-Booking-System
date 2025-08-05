@@ -1,0 +1,15 @@
+2551014654211;Centru Mobil Vaccinare Comuna Babadag
+1741012665599;Centru Vaccinare Casa Tineretului
+6050930558899;Centru Vaccinare Pavilion Expo
+2551014654211;Centru Vaccinare Școală Gimnazială
+2660112554411;Centru Vaccinare Stadion Municipal
+6030622414141;Centru Vaccinare Sala Sporturilor
+6050930420039;Centru Vaccinare Policlinica
+1491010558844;Centru Vaccinare Școală Gimnazială
+1751010114455;Centru Vaccinare Clubul Pensionarilor Calarasi
+1751010114455;Centru Vaccinare Zona Industrială
+1740810454466;Centru Vaccinare Sala Sporturilor
+2950202114455;Centru Mobil Vaccinare Braila – Comuna Calafat
+2660405102233;Centru Vaccinare Casa Tineretului Tulcea
+6030622414141;Centru Vaccinare Policlinica Centrală
+6020105441144;Centru Vaccinare Școala Gimnazială Măcin

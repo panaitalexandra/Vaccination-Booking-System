@@ -1,0 +1,7 @@
+Chirea;Iulian;1741012665599;Centru Vaccinare Casa Tineretului;2025-07-05;11:00;Pfizer
+Roberts;Ema;2660112554411;Centru Vaccinare Stadion Municipal;2025-07-12;11:00;Pfizer
+Kora;Young;6050930420039;Centru Vaccinare Policlinica;2025-07-20;08:00;Pfizer
+Toma;Costel;1491010558844;Centru Vaccinare Școală Gimnazială;2025-07-30;09:00;Moderna
+Usah;Clara;2950202114455;Centru Mobil Vaccinare Braila – Comuna Calafat;2025-07-11;11:00;Pfizer
+Ene;Flori;2660405102233;Centru Vaccinare Casa Tineretului Tulcea;2025-07-10;08:00;Pfizer
+Traian;Olga;6020105441144;Centru Vaccinare Școala Gimnazială Măcin;2025-09-13;10:00;Moderna
