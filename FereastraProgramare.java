@@ -1,6 +1,6 @@
 /**
  *
- * @author Mihaila Alexia-Andreea
+ * @author Panait Claudia-Alexandra
  */
 import javax.swing.*;//componente User Interface(Jbuton,Jlabel..)
 import javax.swing.table.DefaultTableModel;//tabele
@@ -214,4 +214,5 @@ public class FereastraProgramare extends JFrame{//clasa extinde Jframe adica cla
         f.setResizable(false);
         f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
     }
+
 }
