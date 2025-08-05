@@ -1,6 +1,6 @@
 /**
  *
- * @author Mihaila Alexia-Andreea
+ * @author Panait Claudia-Alexandra
  */
 public class ValidatorEmail {
         public static boolean esteValid(String email) {
@@ -25,3 +25,4 @@ public class ValidatorEmail {
             return false;
         }
 }
+
