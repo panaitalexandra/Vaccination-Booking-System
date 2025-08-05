@@ -1,6 +1,6 @@
 /**
  *
- * @author Mihaila ALexia-Andreea
+ * @author Panait Claudia-Alexandra
  */
 public class ActIdentitate {
     private String CNP, serie, numar, judet, localitate;
@@ -30,3 +30,4 @@ public class ActIdentitate {
         return this.localitate;
     }
 }
+
